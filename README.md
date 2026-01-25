@@ -1,5 +1,4 @@
 # Network-Medicine-Alzheimer-s-dataset-
-# Network-Medicine-Alzheimer-s-dataset-
 
 # AD: Alzheimer's Disease
 - A progressive neurodegenerative disorder and the most common cause of dementia
@@ -146,7 +145,7 @@ The image shows a Scree Plot used in the Elbow Method for determining the optima
 - The elbow point (here at k = 3) is where the rate of SSE reduction slows down significantly. This is considered the optimal number of clusters.
 
 # Switch Mining()
-we will get the swutch genes at the end of this module
+we will get the switch genes at the end of this module which is 744
 ## APCC distribution
 - The Average pearson correlation coefficient measured how the node are co expressed or co related with the nearest neighbour it can be positive or negative correlation in the correlation network
 - APCC value is assigned to each node in the correlation network
