@@ -352,6 +352,7 @@ switch genes. This convergence between expression‑based and
 topology‑based methods reinforces the robustness of our identified gene 
 set and highlights their central role in the alzheimer's disease”
 
-<img width="875" height="481" alt="image" src="https://github.com/user-attachments/assets/23101d3b-9232-4604-924b-680a011cee8f" />
+<img width="1077" height="586" alt="image" src="https://github.com/user-attachments/assets/ae1459ac-26ef-498d-b11a-d0e2084f9ecf" />
+
 
 
